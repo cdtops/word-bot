@@ -12,6 +12,8 @@ const REPLACEMENTS = {
   'retreats': 'convenings',
   'stipend':  'honorarium',
   'stipends': 'honoraria',
+  'i think':  'I wonder',
+  'I think':  'I wonder',
 };
 // ────────────────────────────────────────────────────────
 
